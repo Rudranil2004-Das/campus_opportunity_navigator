@@ -35,6 +35,12 @@ Campus-Opportunity-Navigator/
 ├── requirements.txt    # Project dependencies
 └── README.md
 ```
+## Live Images
+
+<img width="1911" height="907" alt="image" src="https://github.com/user-attachments/assets/6026f8da-0566-4f16-8147-4145517a1585" />
+<img width="1917" height="906" alt="image" src="https://github.com/user-attachments/assets/e37491b2-758f-4928-b75e-7b58bc060efb" />
+
+
 
 ## ⚙️ Installation & Setup
 
